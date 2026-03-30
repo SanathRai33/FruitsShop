@@ -1,0 +1,128 @@
+/* Global Reset */
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+  max-width: 100vw;
+}
+
+/* Header */
+#header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background: linear-gradient(135deg, #6dd5ed, #2193b0);
+  color: white;
+}
+
+#header input {
+  width: 250px;
+  padding: 8px;
+  border: none;
+  border-radius: 5px;
+  outline: none;
+}
+
+/* Form */
+form {
+  margin: 30px auto;
+  width: 60%;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+form input {
+  flex: 1;
+  padding: 10px;
+  border: 2px solid #4caf50;
+  border-radius: 6px;
+  outline: none;
+  transition: 0.3s;
+}
+
+form input:focus {
+  border-color: #2e7d32;
+}
+
+/* Button */
+form button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  background: #4caf50;
+  color: rgb(247, 214, 232);
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+form button:hover {
+  background: #388e3c;
+}
+
+/* List Container */
+ul {
+  list-style: none;
+  width: 60%;
+  margin: auto;
+  padding: 10px;
+}
+
+/* List Items */
+li {
+  background: #fff;
+  margin: 10px 0;
+  padding: 15px;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+li:hover {
+  transform: scale(1.02);
+}
+
+/* Description */
+li p {
+  margin-top: 5px;
+  font-style: italic;
+  color: #555;
+}
+
+/* Buttons container */
+li button {
+  margin-top: 5px;
+  align-self: flex-end;
+}
+
+/* Delete Button */
+.delete-btn {
+  background: #ff4d4d;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 6px 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.delete-btn:hover {
+  background: #cc0000;
+}
+
+/* Edit Button */
+.edit-btn {
+  background: #2196f3;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 6px 12px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.edit-btn:hover {
+  background: #0b7dda;
+}
